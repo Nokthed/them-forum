@@ -1,6 +1,4 @@
-/* Them · sujet de présentation (version A « Écho »)
-   À coller dans : Panneau d'administration › Affichage › Images et Couleurs › Couleurs › onglet « Feuille de style CSS ».
-   Le @import des polices doit rester tout en haut de la feuille. Toutes les règles sont limitées au bloc .them-pres. */
+/* Them · sujet de présentation (version A « Écho ») */
 @import url('https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@0,6..72,300..600;1,6..72,300..500&family=Outfit:wght@200;300;500&family=IBM+Plex+Mono:wght@400;500&family=Special+Elite&display=swap');
 
 /* Mise en page */
