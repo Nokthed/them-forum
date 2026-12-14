@@ -177,3 +177,8 @@
 
 @media (max-width: 640px) { .them-in { padding: 0 22px 32px !important; } .them-head { height: 240px !important; } .them-logo { width: 78% !important; margin-top: -80px !important; } .them-ring { display: none !important; } .them-tilt { transform: none !important; } .them-cap { margin-top: 14px !important; } .them-eb { left: 22px !important; right: 22px !important; top: 22px !important; } }
 @media (prefers-reduced-motion: reduce) { .them-pulse, .them-b { animation: none !important; } }
+
+/* ForumActif : masque l'encadré « Agrandir cette image » ajouté par le redimensionneur d'images, et ses retours à la ligne */
+.them-pres .resizebox { display: none !important; }
+.them-pres br:has(+ .resizebox), .them-pres .resizebox + br, .them-pres .them-tilt > br, .them-pres .them-head > br { display: none !important; }
+.them-pres img.resize_img { cursor: default; pointer-events: none; }
