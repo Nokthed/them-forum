@@ -1,0 +1,179 @@
+/* Them · sujet de présentation (version A « Écho »)
+   À coller dans : Panneau d'administration › Affichage › Images et Couleurs › Couleurs › onglet « Feuille de style CSS ».
+   Le @import des polices doit rester tout en haut de la feuille. Toutes les règles sont limitées au bloc .them-pres. */
+@import url('https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@0,6..72,300..600;1,6..72,300..500&family=Outfit:wght@200;300;500&family=IBM+Plex+Mono:wght@400;500&family=Special+Elite&display=swap');
+
+/* Mise en page */
+.them-pres.them-s1 { position: relative; overflow: hidden; max-width: 800px; margin: 10px auto; box-sizing: border-box; background: #0b0c0d; border: 1px solid rgba(255,255,255,.09); border-radius: 24px; color: #e9e6de; font-family: 'Newsreader', Georgia, 'Times New Roman', serif; font-size: 18px; line-height: 1.62; text-align: left; }
+.them-pres .them-s2 { position: relative; height: 400px; overflow: hidden; }
+.them-pres .them-s3 { display: block; width: 100%; height: 100%; object-fit: cover; object-position: 50% 40%; margin: 0; border: 0; max-width: none; }
+.them-pres .them-s4 { position: absolute; inset: 0; background: linear-gradient(180deg, rgba(11,12,13,.55) 0%, rgba(11,12,13,0) 26%, rgba(11,12,13,.35) 58%, #0b0c0d 97%), linear-gradient(90deg, rgba(11,12,13,.7) 0%, rgba(11,12,13,0) 22%, rgba(11,12,13,0) 78%, rgba(11,12,13,.7) 100%); }
+.them-pres .them-s5 { position: absolute; left: 81%; top: 38%; width: 420px; height: 420px; margin: -210px 0 0 -210px; border-radius: 50%; background: radial-gradient(closest-side, rgba(255,190,110,.32), rgba(255,170,80,.08) 55%, rgba(0,0,0,0)); mix-blend-mode: screen; pointer-events: none; }
+.them-pres .them-s6 { position: absolute; left: -50%; top: -50%; width: 200%; height: 200%; opacity: .07; mix-blend-mode: overlay; pointer-events: none; }
+.them-pres .them-s7 { position: absolute; left: 81%; top: 38%; width: 0; height: 0; }
+.them-pres .them-s8 { position: absolute; left: -90px; top: -90px; width: 180px; height: 180px; border-radius: 50%; border: 1px solid rgba(244,166,58,.35); }
+.them-pres .them-s9 { position: absolute; left: -170px; top: -170px; width: 340px; height: 340px; border-radius: 50%; border: 1px dashed rgba(244,166,58,.22); }
+.them-pres .them-s10 { position: absolute; left: -260px; top: -260px; width: 520px; height: 520px; border-radius: 50%; border: 1.5px solid rgba(244,166,58,.7); opacity: 0; animation-delay: 0s; }
+.them-pres .them-s11 { position: absolute; left: -260px; top: -260px; width: 520px; height: 520px; border-radius: 50%; border: 1.5px solid rgba(244,166,58,.7); opacity: 0; animation-delay: 1.4s; }
+.them-pres .them-s12 { position: absolute; left: -260px; top: -260px; width: 520px; height: 520px; border-radius: 50%; border: 1.5px solid rgba(244,166,58,.7); opacity: 0; animation-delay: 2.8s; }
+.them-pres .them-s13 { position: absolute; left: 58px; top: 30px; font-family: 'IBM Plex Mono', Consolas, monospace; font-size: 11px; letter-spacing: .16em; text-transform: uppercase; color: #8f918f; color: #b9b7b0; }
+.them-pres .them-s14 { display: inline-block; width: 6px; height: 6px; margin-right: 9px; border-radius: 50%; background: #ea5a43; vertical-align: 1px; }
+.them-pres .them-s15 { position: relative; padding: 0 58px 48px; }
+.them-pres .them-s16 { position: relative; display: block; width: 400px; max-width: 100%; height: auto; margin: -150px 0 0 -8px; border: 0; filter: drop-shadow(0 12px 30px rgba(0,0,0,.6)); }
+.them-pres .them-s17 { margin: 14px 0 0; font-style: italic; font-size: 22px; color: #cfcdc6; }
+.them-pres .them-s18 { max-width: 560px; margin: 36px 0 0; font-style: italic; font-size: 20px; line-height: 1.55; color: #b9b7b0; }
+.them-pres .them-s19 { height: 1px; margin: 42px 0 36px; background: linear-gradient(90deg, rgba(255,255,255,.16), rgba(255,255,255,0)); }
+.them-pres .them-s20 { margin: 0 0 20px; }
+.them-pres .them-s21 { display: flex; flex-wrap: wrap; margin: 36px 0; border-top: 1px solid rgba(255,255,255,.09); border-bottom: 1px solid rgba(255,255,255,.09); }
+.them-pres .them-s22 { flex: 1 1 112px; padding: 24px 18px 20px 0; }
+.them-pres .them-s23 { overflow: hidden; }
+.them-pres .them-s24 { font-family: 'Outfit', 'Segoe UI', sans-serif; font-weight: 200; font-size: 64px; line-height: 1; letter-spacing: -.02em; color: #f3f1ea; }
+.them-pres .them-s25 { margin-top: 12px; font-family: 'IBM Plex Mono', Consolas, monospace; font-size: 11px; line-height: 1.5; letter-spacing: .12em; text-transform: uppercase; color: #8f918f; }
+.them-pres .them-s26 { flex: 1 1 112px; padding: 24px 0px 20px 0; }
+.them-pres .them-s27 { font-family: 'Outfit', 'Segoe UI', sans-serif; font-weight: 200; font-size: 64px; line-height: 1; letter-spacing: -.02em; color: #f4a63a; }
+.them-pres .them-s28 { margin: 0 0 6px; font-weight: 300; font-size: 44px; line-height: 1.05; letter-spacing: -.02em; color: #f3f1ea; }
+.them-pres .them-s29 { font-style: italic; color: #f4a63a; }
+.them-pres .them-s30 { margin: 0 0 20px; margin-top: 14px; }
+.them-pres .them-s31 { margin: 30px 0 34px; }
+.them-pres .them-s32 { height: 72px; line-height: 0; white-space: nowrap; overflow: hidden; }
+.them-pres .them-s33 { display: inline-block; vertical-align: bottom; width: 1.1%; margin-right: .68%; height: 4px; border-radius: 2px; background: rgba(244,166,58,0.25); transform-origin: 50% 100%; animation: them-bar 2.8s 0.00s ease-in-out infinite; }
+.them-pres .them-s34 { display: inline-block; vertical-align: bottom; width: 1.1%; margin-right: .68%; height: 4px; border-radius: 2px; background: rgba(244,166,58,0.26); transform-origin: 50% 100%; animation: them-bar 2.8s 0.05s ease-in-out infinite; }
+.them-pres .them-s35 { display: inline-block; vertical-align: bottom; width: 1.1%; margin-right: .68%; height: 6px; border-radius: 2px; background: rgba(244,166,58,0.28); transform-origin: 50% 100%; animation: them-bar 2.8s 0.10s ease-in-out infinite; }
+.them-pres .them-s36 { display: inline-block; vertical-align: bottom; width: 1.1%; margin-right: .68%; height: 4px; border-radius: 2px; background: rgba(244,166,58,0.29); transform-origin: 50% 100%; animation: them-bar 2.8s 0.15s ease-in-out infinite; }
+.them-pres .them-s37 { display: inline-block; vertical-align: bottom; width: 1.1%; margin-right: .68%; height: 6px; border-radius: 2px; background: rgba(244,166,58,0.30); transform-origin: 50% 100%; animation: them-bar 2.8s 0.20s ease-in-out infinite; }
+.them-pres .them-s38 { display: inline-block; vertical-align: bottom; width: 1.1%; margin-right: .68%; height: 5px; border-radius: 2px; background: rgba(244,166,58,0.32); transform-origin: 50% 100%; animation: them-bar 2.8s 0.25s ease-in-out infinite; }
+.them-pres .them-s39 { display: inline-block; vertical-align: bottom; width: 1.1%; margin-right: .68%; height: 5px; border-radius: 2px; background: rgba(244,166,58,0.33); transform-origin: 50% 100%; animation: them-bar 2.8s 0.30s ease-in-out infinite; }
+.them-pres .them-s40 { display: inline-block; vertical-align: bottom; width: 1.1%; margin-right: .68%; height: 7px; border-radius: 2px; background: rgba(244,166,58,0.35); transform-origin: 50% 100%; animation: them-bar 2.8s 0.35s ease-in-out infinite; }
+.them-pres .them-s41 { display: inline-block; vertical-align: bottom; width: 1.1%; margin-right: .68%; height: 5px; border-radius: 2px; background: rgba(244,166,58,0.36); transform-origin: 50% 100%; animation: them-bar 2.8s 0.40s ease-in-out infinite; }
+.them-pres .them-s42 { display: inline-block; vertical-align: bottom; width: 1.1%; margin-right: .68%; height: 7px; border-radius: 2px; background: rgba(244,166,58,0.37); transform-origin: 50% 100%; animation: them-bar 2.8s 0.45s ease-in-out infinite; }
+.them-pres .them-s43 { display: inline-block; vertical-align: bottom; width: 1.1%; margin-right: .68%; height: 6px; border-radius: 2px; background: rgba(244,166,58,0.39); transform-origin: 50% 100%; animation: them-bar 2.8s 0.50s ease-in-out infinite; }
+.them-pres .them-s44 { display: inline-block; vertical-align: bottom; width: 1.1%; margin-right: .68%; height: 6px; border-radius: 2px; background: rgba(244,166,58,0.40); transform-origin: 50% 100%; animation: them-bar 2.8s 0.55s ease-in-out infinite; }
+.them-pres .them-s45 { display: inline-block; vertical-align: bottom; width: 1.1%; margin-right: .68%; height: 9px; border-radius: 2px; background: rgba(244,166,58,0.41); transform-origin: 50% 100%; animation: them-bar 2.8s 0.60s ease-in-out infinite; }
+.them-pres .them-s46 { display: inline-block; vertical-align: bottom; width: 1.1%; margin-right: .68%; height: 12px; border-radius: 2px; background: rgba(244,166,58,0.43); transform-origin: 50% 100%; animation: them-bar 2.8s 0.65s ease-in-out infinite; }
+.them-pres .them-s47 { display: inline-block; vertical-align: bottom; width: 1.1%; margin-right: .68%; height: 8px; border-radius: 2px; background: rgba(244,166,58,0.44); transform-origin: 50% 100%; animation: them-bar 2.8s 0.70s ease-in-out infinite; }
+.them-pres .them-s48 { display: inline-block; vertical-align: bottom; width: 1.1%; margin-right: .68%; height: 9px; border-radius: 2px; background: rgba(244,166,58,0.45); transform-origin: 50% 100%; animation: them-bar 2.8s 0.75s ease-in-out infinite; }
+.them-pres .them-s49 { display: inline-block; vertical-align: bottom; width: 1.1%; margin-right: .68%; height: 13px; border-radius: 2px; background: rgba(244,166,58,0.47); transform-origin: 50% 100%; animation: them-bar 2.8s 0.80s ease-in-out infinite; }
+.them-pres .them-s50 { display: inline-block; vertical-align: bottom; width: 1.1%; margin-right: .68%; height: 16px; border-radius: 2px; background: rgba(244,166,58,0.48); transform-origin: 50% 100%; animation: them-bar 2.8s 0.85s ease-in-out infinite; }
+.them-pres .them-s51 { display: inline-block; vertical-align: bottom; width: 1.1%; margin-right: .68%; height: 14px; border-radius: 2px; background: rgba(244,166,58,0.50); transform-origin: 50% 100%; animation: them-bar 2.8s 0.90s ease-in-out infinite; }
+.them-pres .them-s52 { display: inline-block; vertical-align: bottom; width: 1.1%; margin-right: .68%; height: 13px; border-radius: 2px; background: rgba(244,166,58,0.51); transform-origin: 50% 100%; animation: them-bar 2.8s 0.95s ease-in-out infinite; }
+.them-pres .them-s53 { display: inline-block; vertical-align: bottom; width: 1.1%; margin-right: .68%; height: 19px; border-radius: 2px; background: rgba(244,166,58,0.52); transform-origin: 50% 100%; animation: them-bar 2.8s 1.00s ease-in-out infinite; }
+.them-pres .them-s54 { display: inline-block; vertical-align: bottom; width: 1.1%; margin-right: .68%; height: 11px; border-radius: 2px; background: rgba(244,166,58,0.54); transform-origin: 50% 100%; animation: them-bar 2.8s 1.05s ease-in-out infinite; }
+.them-pres .them-s55 { display: inline-block; vertical-align: bottom; width: 1.1%; margin-right: .68%; height: 20px; border-radius: 2px; background: rgba(244,166,58,0.55); transform-origin: 50% 100%; animation: them-bar 2.8s 1.10s ease-in-out infinite; }
+.them-pres .them-s56 { display: inline-block; vertical-align: bottom; width: 1.1%; margin-right: .68%; height: 15px; border-radius: 2px; background: rgba(244,166,58,0.56); transform-origin: 50% 100%; animation: them-bar 2.8s 1.15s ease-in-out infinite; }
+.them-pres .them-s57 { display: inline-block; vertical-align: bottom; width: 1.1%; margin-right: .68%; height: 14px; border-radius: 2px; background: rgba(244,166,58,0.58); transform-origin: 50% 100%; animation: them-bar 2.8s 1.20s ease-in-out infinite; }
+.them-pres .them-s58 { display: inline-block; vertical-align: bottom; width: 1.1%; margin-right: .68%; height: 14px; border-radius: 2px; background: rgba(244,166,58,0.59); transform-origin: 50% 100%; animation: them-bar 2.8s 1.25s ease-in-out infinite; }
+.them-pres .them-s59 { display: inline-block; vertical-align: bottom; width: 1.1%; margin-right: .68%; height: 17px; border-radius: 2px; background: rgba(244,166,58,0.60); transform-origin: 50% 100%; animation: them-bar 2.8s 1.30s ease-in-out infinite; }
+.them-pres .them-s60 { display: inline-block; vertical-align: bottom; width: 1.1%; margin-right: .68%; height: 24px; border-radius: 2px; background: rgba(244,166,58,0.62); transform-origin: 50% 100%; animation: them-bar 2.8s 1.35s ease-in-out infinite; }
+.them-pres .them-s61 { display: inline-block; vertical-align: bottom; width: 1.1%; margin-right: .68%; height: 17px; border-radius: 2px; background: rgba(244,166,58,0.63); transform-origin: 50% 100%; animation: them-bar 2.8s 1.40s ease-in-out infinite; }
+.them-pres .them-s62 { display: inline-block; vertical-align: bottom; width: 1.1%; margin-right: .68%; height: 24px; border-radius: 2px; background: rgba(244,166,58,0.65); transform-origin: 50% 100%; animation: them-bar 2.8s 1.45s ease-in-out infinite; }
+.them-pres .them-s63 { display: inline-block; vertical-align: bottom; width: 1.1%; margin-right: .68%; height: 25px; border-radius: 2px; background: rgba(244,166,58,0.66); transform-origin: 50% 100%; animation: them-bar 2.8s 1.50s ease-in-out infinite; }
+.them-pres .them-s64 { display: inline-block; vertical-align: bottom; width: 1.1%; margin-right: .68%; height: 23px; border-radius: 2px; background: rgba(244,166,58,0.67); transform-origin: 50% 100%; animation: them-bar 2.8s 1.55s ease-in-out infinite; }
+.them-pres .them-s65 { display: inline-block; vertical-align: bottom; width: 1.1%; margin-right: .68%; height: 26px; border-radius: 2px; background: rgba(244,166,58,0.69); transform-origin: 50% 100%; animation: them-bar 2.8s 1.60s ease-in-out infinite; }
+.them-pres .them-s66 { display: inline-block; vertical-align: bottom; width: 1.1%; margin-right: .68%; height: 20px; border-radius: 2px; background: rgba(244,166,58,0.70); transform-origin: 50% 100%; animation: them-bar 2.8s 1.65s ease-in-out infinite; }
+.them-pres .them-s67 { display: inline-block; vertical-align: bottom; width: 1.1%; margin-right: .68%; height: 20px; border-radius: 2px; background: rgba(244,166,58,0.71); transform-origin: 50% 100%; animation: them-bar 2.8s 1.70s ease-in-out infinite; }
+.them-pres .them-s68 { display: inline-block; vertical-align: bottom; width: 1.1%; margin-right: .68%; height: 24px; border-radius: 2px; background: rgba(244,166,58,0.73); transform-origin: 50% 100%; animation: them-bar 2.8s 1.75s ease-in-out infinite; }
+.them-pres .them-s69 { display: inline-block; vertical-align: bottom; width: 1.1%; margin-right: .68%; height: 33px; border-radius: 2px; background: rgba(244,166,58,0.74); transform-origin: 50% 100%; animation: them-bar 2.8s 1.80s ease-in-out infinite; }
+.them-pres .them-s70 { display: inline-block; vertical-align: bottom; width: 1.1%; margin-right: .68%; height: 30px; border-radius: 2px; background: rgba(244,166,58,0.75); transform-origin: 50% 100%; animation: them-bar 2.8s 1.85s ease-in-out infinite; }
+.them-pres .them-s71 { display: inline-block; vertical-align: bottom; width: 1.1%; margin-right: .68%; height: 28px; border-radius: 2px; background: rgba(244,166,58,0.77); transform-origin: 50% 100%; animation: them-bar 2.8s 1.90s ease-in-out infinite; }
+.them-pres .them-s72 { display: inline-block; vertical-align: bottom; width: 1.1%; margin-right: .68%; height: 35px; border-radius: 2px; background: rgba(244,166,58,0.78); transform-origin: 50% 100%; animation: them-bar 2.8s 1.95s ease-in-out infinite; }
+.them-pres .them-s73 { display: inline-block; vertical-align: bottom; width: 1.1%; margin-right: .68%; height: 33px; border-radius: 2px; background: rgba(244,166,58,0.80); transform-origin: 50% 100%; animation: them-bar 2.8s 2.00s ease-in-out infinite; }
+.them-pres .them-s74 { display: inline-block; vertical-align: bottom; width: 1.1%; margin-right: .68%; height: 31px; border-radius: 2px; background: rgba(244,166,58,0.81); transform-origin: 50% 100%; animation: them-bar 2.8s 2.05s ease-in-out infinite; }
+.them-pres .them-s75 { display: inline-block; vertical-align: bottom; width: 1.1%; margin-right: .68%; height: 43px; border-radius: 2px; background: rgba(244,166,58,0.82); transform-origin: 50% 100%; animation: them-bar 2.8s 2.10s ease-in-out infinite; }
+.them-pres .them-s76 { display: inline-block; vertical-align: bottom; width: 1.1%; margin-right: .68%; height: 42px; border-radius: 2px; background: rgba(244,166,58,0.84); transform-origin: 50% 100%; animation: them-bar 2.8s 2.15s ease-in-out infinite; }
+.them-pres .them-s77 { display: inline-block; vertical-align: bottom; width: 1.1%; margin-right: .68%; height: 33px; border-radius: 2px; background: rgba(244,166,58,0.85); transform-origin: 50% 100%; animation: them-bar 2.8s 2.20s ease-in-out infinite; }
+.them-pres .them-s78 { display: inline-block; vertical-align: bottom; width: 1.1%; margin-right: .68%; height: 42px; border-radius: 2px; background: rgba(244,166,58,0.86); transform-origin: 50% 100%; animation: them-bar 2.8s 2.25s ease-in-out infinite; }
+.them-pres .them-s79 { display: inline-block; vertical-align: bottom; width: 1.1%; margin-right: .68%; height: 42px; border-radius: 2px; background: rgba(244,166,58,0.88); transform-origin: 50% 100%; animation: them-bar 2.8s 2.30s ease-in-out infinite; }
+.them-pres .them-s80 { display: inline-block; vertical-align: bottom; width: 1.1%; margin-right: .68%; height: 52px; border-radius: 2px; background: rgba(244,166,58,0.89); transform-origin: 50% 100%; animation: them-bar 2.8s 2.35s ease-in-out infinite; }
+.them-pres .them-s81 { display: inline-block; vertical-align: bottom; width: 1.1%; margin-right: .68%; height: 50px; border-radius: 2px; background: rgba(244,166,58,0.90); transform-origin: 50% 100%; animation: them-bar 2.8s 2.40s ease-in-out infinite; }
+.them-pres .them-s82 { display: inline-block; vertical-align: bottom; width: 1.1%; margin-right: .68%; height: 40px; border-radius: 2px; background: rgba(244,166,58,0.92); transform-origin: 50% 100%; animation: them-bar 2.8s 2.45s ease-in-out infinite; }
+.them-pres .them-s83 { display: inline-block; vertical-align: bottom; width: 1.1%; margin-right: .68%; height: 60px; border-radius: 2px; background: rgba(244,166,58,0.93); transform-origin: 50% 100%; animation: them-bar 2.8s 2.50s ease-in-out infinite; }
+.them-pres .them-s84 { display: inline-block; vertical-align: bottom; width: 1.1%; margin-right: .68%; height: 37px; border-radius: 2px; background: rgba(244,166,58,0.95); transform-origin: 50% 100%; animation: them-bar 2.8s 2.55s ease-in-out infinite; }
+.them-pres .them-s85 { display: inline-block; vertical-align: bottom; width: 1.1%; margin-right: .68%; height: 47px; border-radius: 2px; background: rgba(244,166,58,0.96); transform-origin: 50% 100%; animation: them-bar 2.8s 2.60s ease-in-out infinite; }
+.them-pres .them-s86 { display: inline-block; vertical-align: bottom; width: 1.1%; margin-right: .68%; height: 59px; border-radius: 2px; background: rgba(244,166,58,0.97); transform-origin: 50% 100%; animation: them-bar 2.8s 2.65s ease-in-out infinite; }
+.them-pres .them-s87 { display: inline-block; vertical-align: bottom; width: 1.1%; margin-right: .68%; height: 42px; border-radius: 2px; background: rgba(244,166,58,0.99); transform-origin: 50% 100%; animation: them-bar 2.8s 2.70s ease-in-out infinite; }
+.them-pres .them-s88 { display: inline-block; vertical-align: bottom; width: 1.1%; margin-right: .68%; height: 53px; border-radius: 2px; background: rgba(244,166,58,1.00); transform-origin: 50% 100%; animation: them-bar 2.8s 2.75s ease-in-out infinite; }
+.them-pres .them-s89 { display: flex; justify-content: space-between; margin-top: 10px; padding-top: 10px; border-top: 1px solid rgba(255,255,255,.09); font-family: 'IBM Plex Mono', Consolas, monospace; font-size: 11px; letter-spacing: .1em; text-transform: uppercase; color: #8f918f; }
+.them-pres .them-s90 { color: #b9b7b0; }
+.them-pres .them-s91 { color: #f4a63a; }
+.them-pres .them-s92 { margin: 40px 0 0; padding: 26px 28px 24px; background: rgba(255,255,255,.035); border: 1px solid rgba(255,255,255,.08); border-radius: 16px; }
+.them-pres .them-s93 { font-family: 'IBM Plex Mono', Consolas, monospace; font-size: 10.5px; letter-spacing: .16em; text-transform: uppercase; color: #8f918f; }
+.them-pres .them-s94 { margin-top: 14px; font-family: 'Outfit', 'Segoe UI', sans-serif; font-size: 17px; font-weight: 500; color: #f3f1ea; }
+.them-pres .them-s95 { font-weight: 300; color: #b9b7b0; }
+.them-pres .them-s96 { margin-top: 8px; }
+.them-pres .them-s97 { margin: 16px 0 0; padding: 2px 0 2px 16px; border-left: 2px solid rgba(244,166,58,.7); }
+.them-pres .them-s98 { font-family: 'IBM Plex Mono', Consolas, monospace; font-size: 10.5px; letter-spacing: .12em; text-transform: uppercase; color: #f4a63a; }
+.them-pres .them-s99 { position: relative; display: inline-block; width: 7px; height: 7px; margin: 0 6px 0 8px; vertical-align: 0; border-radius: 50%; background: #f4a63a; }
+.them-pres .them-s100 { position: absolute; left: -1px; top: -1px; width: 7px; height: 7px; border-radius: 50%; border: 1px solid #f4a63a; }
+.them-pres .them-s101 { color: #8f918f; text-transform: none; letter-spacing: .02em; }
+.them-pres .them-s102 { margin-top: 4px; font-style: italic; }
+.them-pres .them-s103 { margin-top: 18px; font-family: 'IBM Plex Mono', Consolas, monospace; font-size: 12px; line-height: 1.9; color: #9b9d9b; }
+.them-pres .them-s104 { color: #73dcd3; }
+.them-pres .them-s105 { color: #ea5a43; }
+.them-pres .them-s106 { margin: 0 0 20px; margin-top: 40px; }
+.them-pres .them-s107 { margin: 40px -20px 0; perspective: 1600px; }
+.them-pres .them-s108 { position: relative; transform: rotateX(9deg) scale(.97); transform-origin: 50% 0; border-radius: 12px; overflow: hidden; border: 1px solid rgba(255,255,255,.1); box-shadow: 0 40px 80px -30px rgba(0,0,0,.9); }
+.them-pres .them-s109 { display: block; width: 100%; height: auto; margin: 0; border: 0; max-width: none; }
+.them-pres .them-s110 { position: absolute; left: 0; right: 0; bottom: 0; height: 38%; background: linear-gradient(180deg, rgba(11,12,13,0), rgba(11,12,13,.92)); }
+.them-pres .them-s111 { position: relative; margin: -34px 0 0; font-family: 'IBM Plex Mono', Consolas, monospace; font-size: 11px; letter-spacing: .06em; color: #8f918f; text-align: center; }
+.them-pres .them-s112 { position: relative; margin: 46px 0 0; padding: 30px 32px 28px; border: 1px solid rgba(255,255,255,.1); border-radius: 4px; background: repeating-linear-gradient(0deg, rgba(255,255,255,.018) 0, rgba(255,255,255,.018) 1px, transparent 1px, transparent 29px), #0e0f10; }
+.them-pres .them-s113 { display: flex; justify-content: space-between; flex-wrap: wrap; gap: 8px; font-family: 'IBM Plex Mono', Consolas, monospace; font-size: 11px; letter-spacing: .16em; text-transform: uppercase; color: #8f918f; font-size: 10.5px; }
+.them-pres .them-s114 { margin-top: 18px; font-size: 18px; line-height: 1.85; color: #cfcdc6; }
+.them-pres .them-s115 { display: inline-block; width: 38%; height: .82em; margin: 0 .35em .14em 0; vertical-align: middle; background: #1d1f20; border-radius: 2px; }
+.them-pres .them-s116 { display: inline-block; width: 22%; height: .82em; margin: 0 .35em .14em 0; vertical-align: middle; background: #1d1f20; border-radius: 2px; }
+.them-pres .them-s117 { display: inline-block; width: 30%; height: .82em; margin: 0 .35em .14em 0; vertical-align: middle; background: #1d1f20; border-radius: 2px; }
+.them-pres .them-s118 { display: inline-block; width: 18%; height: .82em; margin: 0 .35em .14em 0; vertical-align: middle; background: #1d1f20; border-radius: 2px; }
+.them-pres .them-s119 { display: inline-block; width: 44%; height: .82em; margin: 0 .35em .14em 0; vertical-align: middle; background: #1d1f20; border-radius: 2px; }
+.them-pres .them-s120 { display: inline-block; width: 26%; height: .82em; margin: 0 .35em .14em 0; vertical-align: middle; background: #1d1f20; border-radius: 2px; }
+.them-pres .them-s121 { display: inline-block; width: 52%; height: .82em; margin: 0 .35em .14em 0; vertical-align: middle; background: #1d1f20; border-radius: 2px; }
+.them-pres .them-s122 { display: inline-block; width: 15%; height: .82em; margin: 0 .35em .14em 0; vertical-align: middle; background: #1d1f20; border-radius: 2px; }
+.them-pres .them-s123 { display: inline-block; width: 28%; height: .82em; margin: 0 .35em .14em 0; vertical-align: middle; background: #1d1f20; border-radius: 2px; }
+.them-pres .them-s124 { display: inline-block; width: 34%; height: .82em; margin: 0 .35em .14em 0; vertical-align: middle; background: #1d1f20; border-radius: 2px; }
+.them-pres .them-s125 { position: absolute; right: 26px; bottom: 22px; padding: 6px 12px 5px; border: 1.5px solid rgba(234,90,67,.75); border-radius: 3px; transform: rotate(-7deg); font-family: 'IBM Plex Mono', Consolas, monospace; font-size: 12px; font-weight: 500; letter-spacing: .22em; text-transform: uppercase; color: #ea5a43; background: rgba(11,12,13,.85); }
+.them-pres .them-s126 { margin: 46px 0 0; padding-top: 24px; border-top: 1px solid rgba(255,255,255,.09); display: flex; flex-wrap: wrap; gap: 14px 28px; align-items: baseline; }
+.them-pres .them-s127 { flex: 0 0 auto; font-family: 'IBM Plex Mono', Consolas, monospace; font-size: 11px; letter-spacing: .16em; text-transform: uppercase; color: #8f918f; }
+.them-pres .them-s128 { flex: 1 1 380px; font-size: 17px; line-height: 1.6; color: #b9b7b0; }
+.them-pres .them-s129 { margin-top: 14px; font-style: italic; font-size: 20px; color: #e9e6de; }
+
+/* Animations et petits écrans */
+@keyframes them-echo { 0% { transform: scale(.18); opacity: .95 } 100% { transform: scale(1); opacity: 0 } }
+@keyframes them-bar { 0%, 100% { transform: scaleY(.5); filter: brightness(.8) } 18% { transform: scaleY(1.08); filter: brightness(1.35) } 40% { transform: scaleY(.62); filter: brightness(.9) } }
+.them-pulse { animation-name: them-echo; animation-duration: 4.2s; animation-timing-function: cubic-bezier(.15,.6,.3,1); animation-iteration-count: infinite; }
+
+@keyframes them-kb { from { transform: scale(1.04) translate3d(0,0,0) } to { transform: scale(1.13) translate3d(-2.5%,1.5%,0) } }
+@keyframes them-flick { 0%, 100% { opacity: .55 } 7% { opacity: .78 } 9% { opacity: .4 } 11% { opacity: .72 } 40% { opacity: .62 } 43% { opacity: .5 } 70% { opacity: .68 } 72% { opacity: .35 } 74% { opacity: .66 } }
+@keyframes them-grain { 0% { transform: translate(0,0) } 25% { transform: translate(-4%,3%) } 50% { transform: translate(3%,-4%) } 75% { transform: translate(-3%,-2%) } 100% { transform: translate(0,0) } }
+@keyframes them-blink { 0%, 100% { opacity: 1 } 50% { opacity: .2 } }
+@keyframes them-rise { from { opacity: 0; transform: translateY(18px); filter: blur(6px) } to { opacity: 1; transform: none; filter: blur(0) } }
+@keyframes them-glow { 0%, 100% { text-shadow: 0 0 0 rgba(244,166,58,0) } 50% { text-shadow: 0 0 22px rgba(244,166,58,.55) } }
+@keyframes them-shim { from { background-position: 120% 0 } to { background-position: -120% 0 } }
+@keyframes them-mini { 0% { transform: scale(.4); opacity: .9 } 100% { transform: scale(2.4); opacity: 0 } }
+.them-kb { animation: them-kb 38s ease-in-out infinite alternate; transform-origin: 70% 40%; }
+.them-flick { animation: them-flick 5.3s steps(1,end) infinite; }
+.them-grain { animation: them-grain 1.1s steps(3) infinite; background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='200' height='200'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.85' numOctaves='2' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='200' height='200' filter='url(%23n)'/%3E%3C/svg%3E"); }
+.them-blink { animation: them-blink 1.6s ease-in-out infinite; }
+.them-in1 { animation: them-rise 1.3s .15s cubic-bezier(.2,.7,.2,1) both; }
+.them-in2 { animation: them-rise 1.3s .55s cubic-bezier(.2,.7,.2,1) both; }
+.them-in3 { animation: them-rise 1.4s .9s cubic-bezier(.2,.7,.2,1) both; }
+.them-glow { animation: them-glow 4.2s ease-in-out infinite; }
+.them-shim { background: linear-gradient(100deg, #1d1f20 30%, #2c2f30 50%, #1d1f20 70%) !important; background-size: 250% 100% !important; animation: them-shim 3.8s linear infinite; }
+.them-mini { animation: them-mini 2.2s ease-out infinite; }
+@keyframes them-v-up { from { opacity: 0; transform: translateY(34px) } to { opacity: 1; transform: none } }
+@keyframes them-v-line { from { transform: scaleX(0) } to { transform: scaleX(1) } }
+@keyframes them-v-num { from { transform: translateY(105%) } to { transform: none } }
+@keyframes them-v-tilt { from { transform: rotateX(30deg) scale(.88); opacity: .3 } to { transform: rotateX(5deg) scale(.97); opacity: 1 } }
+@keyframes them-v-stamp { 0% { transform: rotate(-7deg) scale(2.2); opacity: 0 } 60% { transform: rotate(-7deg) scale(.94); opacity: 1 } 100% { transform: rotate(-7deg) scale(1); opacity: 1 } }
+@keyframes them-v-type { from { opacity: 0; transform: translateX(-10px) } to { opacity: 1; transform: none } }
+@supports (animation-timeline: view()) {
+ .them-rv { animation: them-v-up linear both; animation-timeline: view(); animation-range: entry 0% entry 55%; }
+ .them-ln { transform-origin: 0 50%; animation: them-v-line linear both; animation-timeline: view(); animation-range: entry 20% cover 35%; }
+ .them-nm { animation: them-v-num linear both; animation-timeline: view(); }
+ .them-nm1 { animation-range: entry 30% cover 30%; } .them-nm2 { animation-range: entry 45% cover 34%; } .them-nm3 { animation-range: entry 60% cover 38%; } .them-nm4 { animation-range: entry 75% cover 42%; }
+ .them-tl { animation: them-v-tilt linear both; animation-timeline: view(); animation-range: entry 0% cover 45%; }
+ .them-st { animation: them-v-stamp linear both; animation-timeline: view(); animation-range: entry 70% cover 50%; }
+ .them-ty { animation: them-v-type linear both; animation-timeline: view(); }
+ .them-ty1 { animation-range: entry 40% cover 40%; } .them-ty2 { animation-range: entry 70% cover 45%; } .them-ty3 { animation-range: entry 100% cover 50%; }
+}
+@media (prefers-reduced-motion: reduce) { .them-kb, .them-flick, .them-grain, .them-blink, .them-in1, .them-in2, .them-in3, .them-glow, .them-shim, .them-mini, .them-rv, .them-ln, .them-nm, .them-tl, .them-st, .them-ty { animation: none !important; } }
+
+@media (max-width: 640px) { .them-in { padding: 0 22px 32px !important; } .them-head { height: 240px !important; } .them-logo { width: 78% !important; margin-top: -80px !important; } .them-ring { display: none !important; } .them-tilt { transform: none !important; } .them-cap { margin-top: 14px !important; } .them-eb { left: 22px !important; right: 22px !important; top: 22px !important; } }
+@media (prefers-reduced-motion: reduce) { .them-pulse, .them-b { animation: none !important; } }
